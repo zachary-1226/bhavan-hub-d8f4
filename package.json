@@ -1,0 +1,12 @@
+{
+  "name": "bhavan-manager",
+  "version": "1.0.0",
+  "description": "A comprehensive community and event celebration hub manager built with Django.",
+  "scripts": {
+    "start": "python mub/bhavan_manager.py runserver",
+    "migrate": "python mub/bhavan_manager.py migrate",
+    "createsuperuser": "python mub/bhavan_manager.py createsuperuser"
+  },
+  "author": "Zachary",
+  "license": "Private"
+}
